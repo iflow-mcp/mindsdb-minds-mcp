@@ -97,6 +97,10 @@ def completion(mind_name: str, message: str, api_key: str) -> str:
     return mind.completion(message)
 
 
+def __main__():
+    # Run the server using stdio transport
+    mcp.run(transport="stdio")
+
+
 if __name__ == '__main__':
-    # Run the server - FastMCP already has host and port from initialization
-    mcp.run()
+    __main__()
